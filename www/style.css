@@ -1,0 +1,132 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f7fb;
+  color: #10213b;
+  overflow: hidden;
+}
+
+.topbar {
+  height: 76px;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  padding: 0 18px;
+  box-shadow: 0 2px 12px #10213b12;
+  position: relative;
+  z-index: 2;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-icon {
+  width: 43px;
+  height: 43px;
+  background: #102b50;
+  color: white;
+  border-radius: 13px;
+  display: grid;
+  place-items: center;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.brand h1 {
+  font-size: 19px;
+  font-weight: 750;
+}
+
+.brand p {
+  font-size: 11px;
+  color: #8290a3;
+  margin-top: 3px;
+}
+
+.search-panel {
+  position: absolute;
+  z-index: 3;
+  top: 91px;
+  left: 14px;
+  right: 14px;
+  height: 53px;
+  background: white;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  padding: 0 12px;
+  gap: 9px;
+  box-shadow: 0 4px 18px #10213b20;
+}
+
+.search-panel span {
+  font-size: 25px;
+  color: #65758b;
+}
+
+.search-panel input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  color: #10213b;
+}
+
+.search-panel button {
+  background: #102b50;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  padding: 10px 13px;
+  font-weight: bold;
+}
+
+#map {
+  position: absolute;
+  top: 76px;
+  bottom: 0;
+  width: 100%;
+}
+
+.map-controls {
+  position: absolute;
+  right: 15px;
+  bottom: 35px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  z-index: 4;
+}
+
+.map-controls button {
+  width: 46px;
+  height: 46px;
+  background: white;
+  color: #102b50;
+  border: none;
+  border-radius: 13px;
+  font-size: 25px;
+  box-shadow: 0 3px 12px #10213b25;
+}
+
+#message {
+  position: absolute;
+  z-index: 5;
+  bottom: 30px;
+  left: 15px;
+  background: white;
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-size: 12px;
+  display: none;
+  max-width: calc(100% - 85px);
+}

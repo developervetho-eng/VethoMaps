@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Vetho Maps</title>
+
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.2/dist/maplibre-gl.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <div class="brand-icon">V</div>
+    <div>
+      <h1>Vetho Maps</h1>
+      <p>Explore your world</p>
+    </div>
+  </div>
+</header>
+
+<div class="search-panel">
+  <span>⌕</span>
+  <input id="searchInput" placeholder="Search places and addresses">
+  <button id="searchButton">Search</button>
+</div>
+
+<main id="map"></main>
+
+<div class="map-controls">
+  <button id="locateButton" aria-label="My location">◎</button>
+  <button id="zoomIn">+</button>
+  <button id="zoomOut">−</button>
+</div>
+
+<div id="message"></div>
+
+<script src="https://unpkg.com/maplibre-gl@5.6.2/dist/maplibre-gl.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
